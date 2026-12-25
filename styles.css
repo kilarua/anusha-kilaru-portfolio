@@ -6,9 +6,9 @@
   --line: #e0e4ea;
   --accent-soft: #e6edff;
   --accent: #4266d5;
-  --display: "Manrope", "DM Sans", sans-serif;
-  --body: "DM Sans", sans-serif;
-  --mono: "DM Mono", monospace;
+  --display: "Aptos Display", "Segoe UI", Arial, sans-serif;
+  --body: "Aptos", "Segoe UI", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 * { box-sizing: border-box; }
