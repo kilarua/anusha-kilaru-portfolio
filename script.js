@@ -70,6 +70,58 @@ dialog?.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
 
+const contactForm = document.querySelector("#contact-form");
+const formStatus = document.querySelector("#form-status");
+
+contactForm?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (!contactForm) return;
+
+  const submitButton = contactForm.querySelector(".contact-submit");
+  const submitLabel = contactForm.querySelector(".submit-label");
+  const formData = new FormData(contactForm);
+
+  if (formData.get("honeypot")) return;
+
+  submitButton.disabled = true;
+  submitLabel.textContent = "Sending...";
+  formStatus.textContent = "";
+
+  try {
+    const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        service_id: "service_h3u2jtf",
+        template_id: "ly8rkna",
+        user_id: "Tmj6aRp-dSJy9dKEB",
+        template_params: {
+          name: formData.get("name"),
+          email: formData.get("email"),
+          subject: formData.get("subject"),
+          message: formData.get("message")
+        }
+      })
+    });
+
+    if (!response.ok) {
+      throw new Error(`EmailJS returned ${response.status}`);
+    }
+
+    contactForm.reset();
+    formStatus.className = "form-status is-success";
+    formStatus.textContent = "Thanks! Your message has been sent.";
+  } catch (error) {
+    console.error("Contact form could not be sent:", error);
+    formStatus.className = "form-status is-error";
+    formStatus.textContent = "Unable to send right now. Please use LinkedIn or GitHub below.";
+  } finally {
+    submitButton.disabled = false;
+    submitLabel.textContent = "Send message";
+  }
+});
+
 const observedSections = document.querySelectorAll(
   "main section[id], .project-card, .about-grid, .approach-grid, .approach-list article"
 );

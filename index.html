@@ -209,9 +209,40 @@
           <div class="section-kicker"><span>05 / SAY HELLO</span><span>OPEN TO CONNECTIONS</span></div>
           <p class="contact-eyebrow">HAVE A PROJECT, AN IDEA, OR JUST WANT TO CONNECT?</p>
           <h2 id="contact-title">Let’s make<br><span>something matter.</span></h2>
+          <div class="contact-grid">
+            <form class="contact-form" id="contact-form">
+              <div class="form-row">
+                <label>
+                  <span>Name</span>
+                  <input type="text" name="name" autocomplete="name" required>
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input type="email" name="email" autocomplete="email" required>
+                </label>
+              </div>
+              <label>
+                <span>Subject</span>
+                <input type="text" name="subject" required>
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <input class="honeypot" type="text" name="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <button class="button button-light contact-submit" type="submit">
+                <span class="submit-label">Send message</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="contact-links">
+              <p>Prefer a direct conversation?</p>
+              <a class="contact-github" href="https://www.linkedin.com/in/anusha-kilaru-995352108/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+              <a class="contact-github" href="https://github.com/kilarua" target="_blank" rel="noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
           <div class="contact-bottom">
-            <a class="button button-light" href="https://www.linkedin.com/in/anusha-kilaru-995352108/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="contact-github" href="https://github.com/kilarua" target="_blank" rel="noreferrer">Or explore GitHub <span aria-hidden="true">↗</span></a>
             <span class="contact-mark" aria-hidden="true">AK.</span>
           </div>
         </div>

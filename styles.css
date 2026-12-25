@@ -178,6 +178,21 @@ button { font: inherit; }
 .contact-inner h2 { margin: 0; font: 700 clamp(48px, 7vw, 82px)/1.04 var(--display); letter-spacing: -.07em; }
 .contact-inner h2 span { color: #85cbc1; }
 .contact-bottom { min-height: 110px; display: flex; align-items: end; gap: 28px; border-top: 1px solid #454c58; margin-top: 55px; padding-top: 25px; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr); gap: 70px; align-items: end; margin-top: 38px; }
+.contact-form { display: grid; gap: 16px; }
+.contact-form label { display: grid; gap: 8px; color: #d4d8de; font: 700 11px var(--mono); letter-spacing: .06em; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid #596171; border-radius: 10px; outline: 0; padding: 13px 14px; background: rgba(255,255,255,.06); color: #fff; font: 400 14px/1.5 var(--body); resize: vertical; transition: border-color .2s ease, background .2s ease, box-shadow .2s ease; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: #85cbc1; background: rgba(255,255,255,.09); box-shadow: 0 0 0 3px rgba(133,203,193,.14); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.contact-form .honeypot { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; pointer-events: none; }
+.contact-submit { justify-self: start; border: 0; cursor: pointer; }
+.contact-submit:disabled { cursor: wait; opacity: .72; transform: none; }
+.form-status { min-height: 20px; margin: 0; font-size: 12px; }
+.form-status.is-success { color: #85cbc1; }
+.form-status.is-error { color: #ffc0ad; }
+.contact-links { display: grid; gap: 12px; padding-bottom: 9px; }
+.contact-links p { margin: 0 0 7px; color: #d4d8de; font-size: 13px; }
+.contact-links .contact-github { display: inline-flex; align-items: center; gap: 8px; width: fit-content; }
 .button-light { background: #f4a18d; color: var(--ink); }
 .button-light:hover { background: #ffc0ad; }
 .contact-github { padding-bottom: 15px; color: #c7c9c1; font-size: 12px; transition: color .2s ease; }
@@ -234,6 +249,7 @@ button { font: inherit; }
   .approach-grid h2 { font-size: 48px; }
   .contact-section { padding-top: 65px; }
   .contact-eyebrow { margin-top: 58px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 38px; }
 }
 @media (max-width: 500px) {
   .shell { width: calc(100% - 36px); }
@@ -262,6 +278,7 @@ button { font: inherit; }
   .work-note { align-items: flex-start; }
   .approach-grid h2 { font-size: 42px; }
   .contact-inner h2 { font-size: clamp(45px, 13vw, 64px); }
+  .form-row { grid-template-columns: 1fr; }
   .contact-bottom { align-items: flex-start; flex-direction: column; gap: 14px; padding-bottom: 15px; }
   .contact-github { padding-bottom: 0; }
   .contact-mark { position: absolute; right: 18px; transform: translateY(135px); }
