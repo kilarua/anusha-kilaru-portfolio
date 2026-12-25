@@ -24,26 +24,26 @@ const projectDetails = {
   signal: {
     kicker: "01 / ANALYTICS ENGINEERING",
     title: "Signal",
-    summary: "A concept for turning operational metrics into clear trends, useful alerts, and confident decisions.",
-    problem: "Teams often have plenty of data but struggle to see what needs attention first.",
-    approach: "Create a focused dashboard with clear metrics, anomaly signals, and drill-down views.",
-    capabilities: "Data modeling, reporting, visualization, trend analysis"
+    summary: "A small support-operations dashboard that turns ticket data into a clear view of service health.",
+    problem: "Support leads need to spot growing backlogs and slow resolution times before customers feel the impact.",
+    approach: "Clean a sample ticket dataset, define a few operational KPIs, and present volume, backlog, and resolution trends in one page.",
+    capabilities: "SQL, Python, data cleaning, KPI design, Power BI, data storytelling"
   },
   daymark: {
     kicker: "02 / FULL-STACK APPLICATION",
     title: "Daymark",
-    summary: "A concept for a calm planning application that helps people organize work and keep priorities visible.",
-    problem: "Task lists become noisy and make it difficult to understand what matters this week.",
-    approach: "Connect a simple interface to structured tasks, schedules, and progress states.",
-    capabilities: "Responsive UI, API design, application flows, product design"
+    summary: "A compact team task board that makes ownership, due dates, and progress easy to scan.",
+    problem: "Managers need a quick way to see who owns each task, what is due, and where work is blocked.",
+    approach: "Build a responsive board with create, read, update, and delete flows, plus filters for owner, due date, and status.",
+    capabilities: "React, JavaScript, responsive UI, REST APIs, SQL, CRUD workflows"
   },
   commonplace: {
     kicker: "03 / AI ENGINEERING",
     title: "Commonplace",
-    summary: "A concept for an AI knowledge assistant that helps users find and understand information across documents.",
-    problem: "Useful information is often scattered across documents, guides, and team notes.",
-    approach: "Build retrieval and answer flows that show relevant context alongside generated responses.",
-    capabilities: "Document search, AI assistance, knowledge systems, source context"
+    summary: "A focused document Q&A demo designed to make answers traceable and avoid unsupported claims.",
+    problem: "People lose time searching internal guides and need to know whether an answer is backed by the source material.",
+    approach: "Index a small set of documents, retrieve relevant passages, cite sources in answers, and test questions the system should decline.",
+    capabilities: "Python, LLM APIs, retrieval-augmented generation, embeddings, citations, evaluation"
   }
 };
 
