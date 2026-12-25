@@ -19,3 +19,20 @@ if (toggle && navLinks) {
 }
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+const observedSections = document.querySelectorAll("main section[id], .project-card");
+
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("enhanced");
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  observedSections.forEach((section) => revealObserver.observe(section));
+}
