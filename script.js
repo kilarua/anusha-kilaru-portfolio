@@ -70,7 +70,9 @@ dialog?.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
 
-const observedSections = document.querySelectorAll("main section[id], .project-card");
+const observedSections = document.querySelectorAll(
+  "main section[id], .project-card, .about-grid, .approach-grid, .approach-list article"
+);
 
 if ("IntersectionObserver" in window) {
   document.documentElement.classList.add("enhanced");
