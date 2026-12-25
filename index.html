@@ -125,7 +125,7 @@
         <div class="about-grid">
           <h2 id="about-title">A thoughtful<br>approach to<br><span>building things.</span></h2>
           <div class="about-copy">
-            <p class="about-lede">I’m Anusha Kilaru—a Senior Analytics Consultant and Senior Software Engineer focused on full-stack applications and AI engineering.</p>
+            <p class="about-lede">I’m Anusha Kilaru—a Senior Software Engineer and Full-Stack AI Engineer focused on building useful, dependable digital experiences.</p>
             <p>I care about understanding the problem, shaping a clear solution, and getting the details right. The featured cards are illustrative concepts—not completed work—and will be replaced with my own builds and experience.</p>
             <a class="text-link underline-link" href="https://github.com/kilarua" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
           </div>
@@ -154,7 +154,8 @@
                 <div class="project-meta"><span>ANALYTICS ENGINEERING</span><span class="sample-tag">SAMPLE CONCEPT</span></div>
                 <h3>Signal</h3>
                 <p>An analytics dashboard concept that turns operational data into clear trends, alerts, and decisions, highlighting data modeling and visualization.</p>
-                    <div class="project-tags"><span>Analytics</span><span>Data modeling</span><span>Visualization</span></div>
+                <div class="project-tags"><span>Analytics</span><span>Data modeling</span><span>Visualization</span></div>
+                <button class="project-button" type="button" data-project="signal">View project details <span aria-hidden="true">↗</span></button>
               </div>
             </article>
             <article class="project-card">
@@ -167,6 +168,7 @@
                 <h3>Daymark</h3>
                 <p>An end-to-end planning app concept for organizing tasks, schedules, and progress through a responsive interface and clear application flows.</p>
                 <div class="project-tags"><span>Web application</span><span>Frontend + backend</span><span>Product design</span></div>
+                <button class="project-button" type="button" data-project="daymark">View project details <span aria-hidden="true">↗</span></button>
               </div>
             </article>
             <article class="project-card">
@@ -179,6 +181,7 @@
                 <h3>Commonplace</h3>
                 <p>An AI-powered knowledge assistant concept that finds relevant information in documents and returns answers with source context.</p>
                 <div class="project-tags"><span>AI assistant</span><span>Document search</span><span>Knowledge tools</span></div>
+                <button class="project-button" type="button" data-project="commonplace">View project details <span aria-hidden="true">↗</span></button>
               </div>
             </article>
           </div>
@@ -214,6 +217,19 @@
         </div>
       </section>
     </main>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+      <p class="dialog-kicker" id="dialog-kicker">PROJECT CONCEPT</p>
+      <h2 id="dialog-title">Project title</h2>
+      <p class="dialog-summary" id="dialog-summary"></p>
+      <div class="dialog-details">
+        <div><span>THE PROBLEM</span><p id="dialog-problem"></p></div>
+        <div><span>THE APPROACH</span><p id="dialog-approach"></p></div>
+        <div><span>CAPABILITIES</span><p id="dialog-capabilities"></p></div>
+      </div>
+      <a class="button button-dark dialog-github" href="https://github.com/kilarua" target="_blank" rel="noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a>
+    </dialog>
 
     <footer class="site-footer shell">
       <a class="wordmark" href="#top">AK<span>.</span></a>
