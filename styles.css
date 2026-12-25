@@ -37,7 +37,9 @@ button { font: inherit; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: #91b744; box-shadow: 0 0 0 4px rgba(145,183,68,.13); }
 .hero h1 { margin: 0; font: 600 clamp(54px, 7vw, 88px)/.99 var(--display); letter-spacing: -.075em; }
 .hero h1 .name { font-weight: 800; }
-.hero-lede { margin: 28px 0 0; color: #64675f; font-size: clamp(17px, 1.8vw, 20px); line-height: 1.65; }
+.hero-role { margin: 22px 0 0; color: var(--ink); font-size: clamp(14px, 1.55vw, 17px); font-weight: 700; line-height: 1.6; }
+.hero-role span { color: var(--accent); padding-inline: 3px; }
+.hero-lede { margin: 12px 0 0; color: #64675f; font-size: clamp(16px, 1.7vw, 19px); line-height: 1.65; }
 .hero-actions { display: flex; align-items: center; gap: 27px; margin-top: 34px; }
 .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 24px; border-radius: 4px; padding: 0 18px; font-size: 13px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
 .button:hover { transform: translateY(-2px); }
