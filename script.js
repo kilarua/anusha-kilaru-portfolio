@@ -93,7 +93,7 @@ contactForm?.addEventListener("submit", async (event) => {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        service_id: "service_h3u2jtf",
+        service_id: "service_er02t07",
         template_id: "ly8rkna",
         user_id: "Tmj6aRp-dSJy9dKEB",
         template_params: {
