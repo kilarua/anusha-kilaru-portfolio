@@ -22,20 +22,20 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 
 const projectDetails = {
   signal: {
-    kicker: "01 / ANALYTICS ENGINEERING",
-    title: "Signal",
-    summary: "A small support-operations dashboard that turns ticket data into a clear view of service health.",
-    problem: "Support leads need to spot growing backlogs and slow resolution times before customers feel the impact.",
-    approach: "Clean a sample ticket dataset, define a few operational KPIs, and present volume, backlog, and resolution trends in one page.",
-    capabilities: "SQL, Python, data cleaning, KPI design, Power BI, data storytelling"
+    kicker: "01 / SAS EG · ANALYTICS",
+    title: "SAS EG Signal",
+    summary: "A SAS Enterprise Guide workflow for turning support operations data into clear service-health reports.",
+    problem: "Support leads need a repeatable way to spot backlogs, delays, and recurring operational issues.",
+    approach: "Move a sample ticket dataset through IICS and Amazon S3, clean and join records in SAS EG, define operational measures, and build tabular and chart-based reports.",
+    capabilities: "SAS EG, IICS, AWS, Amazon S3, reporting"
   },
   daymark: {
     kicker: "02 / FULL-STACK APPLICATION",
     title: "Daymark",
     summary: "A compact team task board that makes ownership, due dates, and progress easy to scan.",
     problem: "Managers need a quick way to see who owns each task, what is due, and where work is blocked.",
-    approach: "Build a responsive board with create, read, update, and delete flows, plus filters for owner, due date, and status.",
-    capabilities: "React, JavaScript, responsive UI, REST APIs, SQL, CRUD workflows"
+    approach: "Build a responsive React interface and REST/SQL service, add owner and status workflows, then deploy the application and supporting assets on AWS.",
+    capabilities: "JavaScript, React, responsive UI, REST APIs, SQL, AWS"
   },
   commonplace: {
     kicker: "03 / AI ENGINEERING",
@@ -43,7 +43,7 @@ const projectDetails = {
     summary: "A focused document Q&A demo designed to make answers traceable and avoid unsupported claims.",
     problem: "People lose time searching internal guides and need to know whether an answer is backed by the source material.",
     approach: "Index a small set of documents, retrieve relevant passages, cite sources in answers, and test questions the system should decline.",
-    capabilities: "Python, LLM APIs, retrieval-augmented generation, embeddings, citations, evaluation"
+    capabilities: "AI agents, VS Code, Python, Git, LLM APIs"
   }
 };
 
