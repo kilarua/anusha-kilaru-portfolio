@@ -105,8 +105,9 @@ contactForm?.addEventListener("submit", async (event) => {
       })
     });
 
+    const responseBody = await response.text();
     if (!response.ok) {
-      throw new Error(`EmailJS returned ${response.status}`);
+      throw new Error(responseBody || `EmailJS returned ${response.status}`);
     }
 
     contactForm.reset();
@@ -115,7 +116,8 @@ contactForm?.addEventListener("submit", async (event) => {
   } catch (error) {
     console.error("Contact form could not be sent:", error);
     formStatus.className = "form-status is-error";
-    formStatus.textContent = "Unable to send right now. Please use LinkedIn or GitHub below.";
+    const details = error instanceof Error ? error.message : "Unknown network error";
+    formStatus.textContent = `Unable to send (${details.slice(0, 200)}). Please use LinkedIn or GitHub below.`;
   } finally {
     submitButton.disabled = false;
     submitLabel.textContent = "Send message";
