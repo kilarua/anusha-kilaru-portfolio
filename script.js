@@ -94,7 +94,7 @@ contactForm?.addEventListener("submit", async (event) => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         service_id: "service_c5cagjh",
-        template_id: "ly8rkna",
+        template_id: "template_ly8rkna",
         user_id: "Tmj6aRp-dSJy9dKEB",
         template_params: {
           name: formData.get("name"),
