@@ -1,6 +1,21 @@
 # Anusha Kilaru — Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript.
+A responsive, single-page portfolio for software engineering, analytics, and applied AI work.
+
+**Live site:** https://kilarua.github.io/anusha-kilaru-portfolio/
+
+## About
+
+The portfolio presents Anusha's role, skills, selected project concepts, working approach, and contact options in a calm editorial layout. It is built with plain HTML, CSS, and JavaScript and deployed to GitHub Pages through GitHub Actions.
+
+## Highlights
+
+- Responsive navigation and mobile layout
+- Accessible project-detail dialogs
+- Subtle intersection-based reveal effects
+- Reduced-motion support
+- EmailJS contact form
+- Automated GitHub Pages deployment
 
 ## Preview locally
 
