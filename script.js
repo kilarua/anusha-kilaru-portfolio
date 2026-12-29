@@ -27,7 +27,7 @@ const projectDetails = {
     summary: "A SAS Enterprise Guide workflow for turning support operations data into clear service-health reports.",
     problem: "Support leads need a repeatable way to spot backlogs, delays, and recurring operational issues.",
     approach: "Move a sample ticket dataset through IICS and Amazon S3, clean and join records in SAS EG, define operational measures, and build tabular and chart-based reports.",
-    capabilities: "SAS EG, IICS, AWS, Amazon S3, reporting"
+    capabilities: "SAS EG, Teradata, IICS, AWS, Amazon S3"
   },
   daymark: {
     kicker: "02 / FULL-STACK APPLICATION",
@@ -35,7 +35,7 @@ const projectDetails = {
     summary: "A compact team task board that makes ownership, due dates, and progress easy to scan.",
     problem: "Managers need a quick way to see who owns each task, what is due, and where work is blocked.",
     approach: "Build a responsive React interface and REST/SQL service, add owner and status workflows, then deploy the application and supporting assets on AWS.",
-    capabilities: "JavaScript, React, responsive UI, REST APIs, SQL, AWS"
+    capabilities: "JavaScript, React, GitHub, REST APIs, SQL, AWS"
   },
   commonplace: {
     kicker: "03 / AI ENGINEERING",
@@ -43,7 +43,7 @@ const projectDetails = {
     summary: "A focused document Q&A demo designed to make answers traceable and avoid unsupported claims.",
     problem: "People lose time searching internal guides and need to know whether an answer is backed by the source material.",
     approach: "Index a small set of documents, retrieve relevant passages, cite sources in answers, and test questions the system should decline.",
-    capabilities: "AI agents, VS Code, Python, Git, LLM APIs"
+    capabilities: "AI agents, Claude, GitHub Copilot, VS Code, Python"
   }
 };
 
